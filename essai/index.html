@@ -394,7 +394,7 @@ body{padding-top:29px}header{top:29px!important}@media print{#tool-band{display:
 var EMAIL_DEMANDES = "contact@3aim.fr"; // plus tard : digital@3aim.fr
 /* version du site : à changer à chaque nouvelle version livrée */
 var VERSION = "v1.16";
-var MAJ = "04/12/2026"; /* v1.16 : option Assistant Marcel (Vente) + 15 € ; v1.15 : mentions légales 3AIM DIGITAL, plus de mise en route pour le pointage ; v1.14 : grille tarifaire 2027 (Vente 15, Finances 19, Espace 9, Pointage 19, Contrôle 49, Pack Intégral 129) */
+var MAJ = "04/12/2026"; /* v1.16 : option Assistant Marcel (Vente) + 15 €, prix de Vente (15 €) affiché dans le tableau des offres ; v1.15 : mentions légales 3AIM DIGITAL, plus de mise en route pour le pointage ; v1.14 : grille tarifaire 2027 (Vente 15, Finances 19, Espace 9, Pointage 19, Contrôle 49, Pack Intégral 129) */
 /* société qui vend (mentions légales) : à changer ici si 3AIM DIGITAL devient une société */
 var SOCIETE = { nom: "3AIM DIGITAL (anciennement MARAM DISTRIBUTION)", forme: "SAS à associé unique au capital de 500 €", rcs: "RCS Saint-Denis de La Réunion 132 182 866", siege: "109 Lotissement Les Lilas, 97440 Saint-André, La Réunion", directeur: "Rachad MOHAMED" };
 
@@ -476,7 +476,7 @@ document.addEventListener("keydown",function(e){if(e.key==="Enter"&&e.target.dat
   /* tableau des offres */
   var t='<thead><tr><th>Module</th><th>Solo · 1 utilisateur<span class="v">'+PRIX.base+' €</span></th><th>Solo à la carte<span class="v">'+PRIX.base+' € + modules</span></th><th class="star">Pack Intégral · 5 utilisateurs, 20 agents<span class="v">'+PRIX.complet+' € tout compris</span></th></tr></thead><tbody>';
   MODULES.forEach(function(m){if(m[6]==="cf")return;
-    t+='<tr data-go="'+m[4]+'" title="Voir le module '+m[1]+'"><td>'+m[0]+' '+m[1]+'</td><td class="'+(m[3]==="base"?'y">✓':'n">—')+'</td><td class="y">'+(m[3]==="base"?"✓":"+ "+m[6]+" €")+'</td><td class="'+(m[8]?'y">✓':'n">—')+'</td></tr>'});
+    t+='<tr data-go="'+m[4]+'" title="Voir le module '+m[1]+'"><td>'+m[0]+' '+m[1]+'</td><td class="'+(m[3]==="base"?'y">'+m[6]+' €':'n">—')+'</td><td class="y">'+(m[3]==="base"?m[6]+" €":"+ "+m[6]+" €")+'</td><td class="'+(m[8]?'y">'+(m[3]==="base"?"inclus":"✓"):'n">—')+'</td></tr>'});
   var cf=MODULES.filter(function(m){return m[6]==="cf"})[0];
   if(cf)t+='<tr data-go="'+cf[4]+'" title="Voir le module '+cf[1]+'"><td>'+cf[0]+' '+cf[1]+'</td><td colspan="3" class="y">Offre à part (Lakaz Pro) : dès '+PRIX.cf[0][1]+' € · voir « Centre de formation » ci-dessous</td></tr>';
   t+='</tbody><tfoot><tr><td colspan="4">Prix HT par mois · sans frais de mise en route · paiement par prélèvement automatique</td></tr></tfoot>';
