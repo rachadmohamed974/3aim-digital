@@ -324,7 +324,7 @@ body{padding-top:29px}header{top:29px!important}@media print{#tool-band{display:
   <div class="grid">
     <div class="price star"><div class="note">Offre Solo · 1 utilisateur · 3AIM Soft Vente</div><div class="v" id="px-base"></div><ul><li>Fiches clients</li><li>Adresse d'intervention sur les devis et factures</li><li>Numérotation réglable, remise à 001 chaque année</li><li>Devis, factures et contrats récurrents</li><li>Remplissage par le SIRET</li><li>Envoi par mail</li></ul></div>
     <div class="price"><div class="note">Modules en plus · offre Solo</div><div class="v" id="px-mods"></div><ul><li>Planning et pointage (avec vos sites), espace entreprise partenaire, Mes finances, préparation de paie…</li><li>Chaque module s'ajoute dans le même menu</li><li>Tous les modules en Solo : <b id="px-solo-tout"></b> par mois</li></ul></div>
-    <div class="price star"><div class="note">Pack Intégral · jusqu'à 5 utilisateurs et 20 agents</div><div class="v" id="px-complet"></div><ul><li>3AIM Soft Vente et tous les modules de gestion inclus</li><li>Jusqu'à 5 utilisateurs bureau et 20 agents terrain, puis + 1 € par agent</li><li>La meilleure offre dès que vous êtes plusieurs ou que vous prenez plusieurs modules</li></ul></div>
+    <div class="price star"><div class="note">Pack Intégral · jusqu'à 5 utilisateurs et 20 agents</div><div class="v" id="px-complet"></div><ul><li>3AIM Soft Vente et tous les modules de gestion inclus</li><li>Jusqu'à 5 utilisateurs bureau et 20 agents terrain, puis + 1 € par agent</li><li>En option : Assistant Marcel (+ 15 €) et photos des factures d'achat (+ 9 €) ; photos avant / après offertes</li><li>La meilleure offre dès que vous êtes plusieurs ou que vous prenez plusieurs modules</li></ul></div>
   </div>
   <h2>Le tableau des offres</h2><p class="sub">Cliquez sur une ligne pour voir le module.</p>
   <div class="syn-wrap"><table class="syn" id="syn"></table></div>
@@ -394,7 +394,7 @@ body{padding-top:29px}header{top:29px!important}@media print{#tool-band{display:
 var EMAIL_DEMANDES = "contact@3aim.fr"; // plus tard : digital@3aim.fr
 /* version du site : à changer à chaque nouvelle version livrée */
 var VERSION = "v1.16";
-var MAJ = "04/12/2026"; /* v1.16 : option Assistant Marcel (Vente) + 15 €, prix de Vente (15 €) affiché dans le tableau des offres ; v1.15 : mentions légales 3AIM DIGITAL, plus de mise en route pour le pointage ; v1.14 : grille tarifaire 2027 (Vente 15, Finances 19, Espace 9, Pointage 19, Contrôle 49, Pack Intégral 129) */
+var MAJ = "04/12/2026"; /* v1.16 : option Assistant Marcel (Vente) + 15 €, prix de Vente (15 €) affiché dans le tableau des offres, Pack Intégral à 99 € (Marcel et photos des factures d'achat en option) ; v1.15 : mentions légales 3AIM DIGITAL, plus de mise en route pour le pointage ; v1.14 : grille tarifaire 2027 (Vente 15, Finances 19, Espace 9, Pointage 19, Contrôle 49, Pack Intégral 129) */
 /* société qui vend (mentions légales) : à changer ici si 3AIM DIGITAL devient une société */
 var SOCIETE = { nom: "3AIM DIGITAL (anciennement MARAM DISTRIBUTION)", forme: "SAS à associé unique au capital de 500 €", rcs: "RCS Saint-Denis de La Réunion 132 182 866", siege: "109 Lotissement Les Lilas, 97440 Saint-André, La Réunion", directeur: "Rachad MOHAMED" };
 
@@ -437,7 +437,7 @@ var ECRANS = {
   ]
 };
 /* ====== PRIX (HT, à changer ici seulement) ====== */
-var PRIX = { base: 15, complet: 129, miseEnRoute: 300, /* miseEnRoute : seulement pour le centre de formation (Lakaz Pro) */
+var PRIX = { base: 15, complet: 99, miseEnRoute: 300, /* miseEnRoute : seulement pour le centre de formation (Lakaz Pro) */
   cf: [ ["Solo", 49, "1 utilisateur : tout le parcours, de la demande au paiement, le tableau de pilotage et le bouton Qualiopi"], ["Équipe « tout compris »", 99, "Jusqu'à 5 utilisateurs, avec le Pack Outils, le Pack Parcours longs (dont le livret numérique) et l'assistant Marcel inclus"] ],
   /* options de l'offre Solo (incluses dans l'offre Équipe) : nom, prix, contenu */
   cfOpt: [ ["Pack Outils", 5, "Envoi des factures à une plateforme de facturation électronique, lien registre de sécurité / DUERP, compteur de temps"], ["Pack Parcours longs", 15, "Sous-traitance, mutualisation et ✨ livret numérique du stagiaire"], ["Assistant Marcel", 15, "Un assistant qui répond à vos questions sur l'outil et vous aide à le remplir (200 questions par mois)"] ] };
